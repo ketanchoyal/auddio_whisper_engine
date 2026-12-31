@@ -25,8 +25,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "auddio_whisper",
-            url: "https://github.com/ketanchoyal/auddio_whisper_engine/releases/download/whisper-v0.0.20/libauddio_whisper_ios.xcframework.zip",
-            checksum: "4b4567576e4fe12676a13983c16989885da0e69896656f1a67752f0c74d06205"
+            url: "https://github.com/ketanchoyal/auddio_whisper_engine/releases/download/whisper-v0.0.21/libauddio_whisper_ios.xcframework.zip",
+            checksum: "6d786e194433565713752d5e47079499cd47541884aafe38725147fc27b53b73"
         )
     ]
 )
