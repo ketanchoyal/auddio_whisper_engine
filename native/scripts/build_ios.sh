@@ -31,6 +31,7 @@ build_slice() {
     -DCMAKE_OSX_ARCHITECTURES="${archs}" \
     -DCMAKE_OSX_DEPLOYMENT_TARGET="${DEPLOYMENT_TARGET}" \
     -DCMAKE_XCODE_ATTRIBUTE_ONLY_ACTIVE_ARCH=NO \
+    -DCMAKE_XCODE_ATTRIBUTE_CODE_SIGNING_ALLOWED=NO \
     "${accel_flags[@]}" \
     -DGGML_OPENMP=OFF
   cmake --build "${dir}" --config Release

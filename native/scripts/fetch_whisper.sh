@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-WHISPER_COMMIT="d1be6fde11ac6e0407606b4e42fe72d34add8037"
+WHISPER_COMMIT="96ec4d9823e9d0211944172da35f9f29134af990" # v1.9.6
 WHISPER_REPO="https://github.com/ggml-org/whisper.cpp.git"
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
